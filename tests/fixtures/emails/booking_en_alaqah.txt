@@ -1,0 +1,11 @@
+Booking.com
+Your booking is confirmed
+Hotel: Example Hotel
+Address: Test City, Example Street 1
+Check-in: 10 August 2026
+Check-out: 12 August 2026
+Room: Standard Double
+2 adults
+Non-refundable
+Total price: AED 2,324
+https://www.booking.com/hotel/ae/example-hotel.html
